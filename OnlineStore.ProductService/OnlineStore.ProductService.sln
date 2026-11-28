@@ -1,0 +1,80 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34221.43
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OnlineStore.ProductService.Core", "OnlineStore.ProductService.Core\OnlineStore.ProductService.Core.csproj", "{B350BB17-C71A-436D-A92C-382C8FC7F0E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{29E8812A-879A-4289-8032-E0269FEEDCE8}"
+	ProjectSection(SolutionItems) = preProject
+		Directory.Packages.props = Directory.Packages.props
+		Dockerfile = Dockerfile
+		NuGet.config = NuGet.config
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OnlineStore.ProductService.DataAccess", "OnlineStore.ProductService.DataAccess\OnlineStore.ProductService.DataAccess.csproj", "{6852EFCA-D422-4924-865C-9955446947C1}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OnlineStore.ProductService.Models", "OnlineStore.ProductService.Models\OnlineStore.ProductService.Models.csproj", "{50609FDF-8E30-458D-A5FD-6906E9C94E51}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OnlineStore.ProductService.Api", "OnlineStore.ProductService.Api\OnlineStore.ProductService.Api.csproj", "{F23AA800-2578-4800-B470-87A44F077AB4}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{3ACD94FD-DD72-4517-9309-EA87730E05F9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "cicd", "cicd", "{0CBE190E-B571-421F-AFED-5DBEC15794CD}"
+	ProjectSection(SolutionItems) = preProject
+		cicd\Jenkinsfile-Merge = cicd\Jenkinsfile-Merge
+		cicd\Jenkinsfile-Pull-Request = cicd\Jenkinsfile-Pull-Request
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{6B7092F2-4D0E-47D5-A91E-1BE434E1B3BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineStore.ProductService.UnitTests", "tests\OnlineStore.ProductService.UnitTests\OnlineStore.ProductService.UnitTests.csproj", "{0FDBC9F6-87F4-4585-9921-C10B95BA1C26}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineStore.ProductService.IntegrationTests", "tests\OnlineStore.ProductService.IntegrationTests\OnlineStore.ProductService.IntegrationTests.csproj", "{0D4D8A97-0F10-4E67-B19F-30BA5454800B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B350BB17-C71A-436D-A92C-382C8FC7F0E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B350BB17-C71A-436D-A92C-382C8FC7F0E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B350BB17-C71A-436D-A92C-382C8FC7F0E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B350BB17-C71A-436D-A92C-382C8FC7F0E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6852EFCA-D422-4924-865C-9955446947C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6852EFCA-D422-4924-865C-9955446947C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6852EFCA-D422-4924-865C-9955446947C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6852EFCA-D422-4924-865C-9955446947C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50609FDF-8E30-458D-A5FD-6906E9C94E51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50609FDF-8E30-458D-A5FD-6906E9C94E51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50609FDF-8E30-458D-A5FD-6906E9C94E51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50609FDF-8E30-458D-A5FD-6906E9C94E51}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F23AA800-2578-4800-B470-87A44F077AB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F23AA800-2578-4800-B470-87A44F077AB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F23AA800-2578-4800-B470-87A44F077AB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F23AA800-2578-4800-B470-87A44F077AB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3ACD94FD-DD72-4517-9309-EA87730E05F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3ACD94FD-DD72-4517-9309-EA87730E05F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3ACD94FD-DD72-4517-9309-EA87730E05F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3ACD94FD-DD72-4517-9309-EA87730E05F9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0FDBC9F6-87F4-4585-9921-C10B95BA1C26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0FDBC9F6-87F4-4585-9921-C10B95BA1C26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0FDBC9F6-87F4-4585-9921-C10B95BA1C26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0FDBC9F6-87F4-4585-9921-C10B95BA1C26}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D4D8A97-0F10-4E67-B19F-30BA5454800B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D4D8A97-0F10-4E67-B19F-30BA5454800B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D4D8A97-0F10-4E67-B19F-30BA5454800B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D4D8A97-0F10-4E67-B19F-30BA5454800B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3D183F02-81CF-47FC-AD86-BFE282F9C57D}
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0FDBC9F6-87F4-4585-9921-C10B95BA1C26} = {6B7092F2-4D0E-47D5-A91E-1BE434E1B3BC}
+		{0D4D8A97-0F10-4E67-B19F-30BA5454800B} = {6B7092F2-4D0E-47D5-A91E-1BE434E1B3BC}
+	EndGlobalSection
+EndGlobal

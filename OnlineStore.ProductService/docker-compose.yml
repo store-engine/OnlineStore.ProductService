@@ -1,0 +1,27 @@
+version: '3.4'
+
+services:
+  onlinestore.productservice.api:
+    # Legacy ACR rollback: onlinestorecr.azurecr.io/onlinestore.productservice.api:1.0.1
+    image: ghcr.io/store-engine/onlinestore.productservice.api:latest
+    build:
+      context: .
+      dockerfile: OnlineStore.ProductService.Api/Dockerfile
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:5002;https://+:7002
+      - CONNECTION_STRING=Server=tcp:YOUR_AZURE_SQL_SERVER,1433;Initial Catalog=estoreProductDB;Persist Security Info=False;User ID=YOUR_USERNAME;Password=YOUR_PASSWORD;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;
+      - MNG_GRPC_URL=https://host.docker.internal:7003/
+      # - RedisConnection=host.docker.internal:6379
+      - CORS_ORIGINS=http://localhost:8080;http://host.docker.internal:8080
+      - RedisConnection=YOUR_REDIS_HOST:6380,password=YOUR_REDIS_PASSWORD,ssl=True,abortConnect=False
+      - SERVICE_BUS_CONNECTION_STRING=Endpoint=sb://YOUR_SERVICE_BUS_NAMESPACE.servicebus.windows.net/;SharedAccessKeyName=commonAccess;SharedAccessKey=YOUR_SERVICE_BUS_KEY
+    ports:
+    - '5002:5002'
+    - '7002:7002'
+    networks:
+    - estore-net
+
+networks:
+  estore-net:
+    driver: bridge

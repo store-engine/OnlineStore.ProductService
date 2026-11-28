@@ -1,0 +1,3 @@
+﻿namespace OnlineStore.ProductService.Core.Handlers.SetVisibilitySubCategories;
+
+public record SetVisibilitySubCategoriesResponse(bool result);

@@ -1,0 +1,3 @@
+﻿namespace OnlineStore.ProductService.Core.Handlers.UpdateSubCategory;
+
+public record UpdateSubCategoryResponse(UpdateSubCategoryRequest result);
